@@ -37,19 +37,37 @@ def check_password():
             layout="centered"
         )
 
+        # FORCE DARK THEME ON LOGIN PAGE
+        st.markdown("""
+        <style>
+            .stApp {
+                background-color: #0E1117 !important;
+            }
+            body, p, span, div, label {
+                color: #FAFAFA !important;
+            }
+            input {
+                background-color: #1E1E1E !important;
+                color: #FFFFFF !important;
+                border: 1px solid #404040 !important;
+            }
+            .stButton > button {
+                background-color: #4CAF50 !important;
+                color: #FFFFFF !important;
+            }
+        </style>
+        """, unsafe_allow_html=True)
+
         st.markdown("""
         <div style='text-align: center; padding: 2rem 0;'>
-            <h1 style='color: #0066FF; font-size: 3.5rem; font-weight: 800; 
-                       background: linear-gradient(135deg, #0066FF 0%, #00E5FF 100%);
-                       -webkit-background-clip: text;
-                       -webkit-text-fill-color: transparent;
+            <h1 style='color: #FFFFFF; font-size: 3rem; font-weight: 700; 
                        margin-bottom: 0.5rem;'>
                 ⚡ NeuraChain AI
             </h1>
-            <p style='color: #666; font-size: 1.3rem; font-weight: 300;'>
+            <p style='color: #B0B0B0; font-size: 1.2rem; font-weight: 400;'>
                 Intelligent Supply Chain Analytics Platform
             </p>
-            <p style='color: #999; font-size: 0.95rem; margin-top: 1rem;'>
+            <p style='color: #808080; font-size: 0.95rem; margin-top: 1rem;'>
                 🔐 Secure Authentication Required
             </p>
         </div>
@@ -68,7 +86,7 @@ def check_password():
                     password_entered()
 
         st.markdown("""
-        <div style='text-align: center; margin-top: 3rem; color: #999; font-size: 0.85rem;'>
+        <div style='text-align: center; margin-top: 3rem; color: #808080; font-size: 0.85rem;'>
             <p>© 2025 NeuraChain AI | Powered by Advanced Machine Learning</p>
         </div>
         """, unsafe_allow_html=True)
@@ -81,16 +99,34 @@ def check_password():
             layout="centered"
         )
 
+        # FORCE DARK THEME ON LOGIN PAGE
+        st.markdown("""
+        <style>
+            .stApp {
+                background-color: #0E1117 !important;
+            }
+            body, p, span, div, label {
+                color: #FAFAFA !important;
+            }
+            input {
+                background-color: #1E1E1E !important;
+                color: #FFFFFF !important;
+                border: 1px solid #404040 !important;
+            }
+            .stButton > button {
+                background-color: #4CAF50 !important;
+                color: #FFFFFF !important;
+            }
+        </style>
+        """, unsafe_allow_html=True)
+
         st.markdown("""
         <div style='text-align: center; padding: 2rem 0;'>
-            <h1 style='color: #0066FF; font-size: 3.5rem; font-weight: 800; 
-                       background: linear-gradient(135deg, #0066FF 0%, #00E5FF 100%);
-                       -webkit-background-clip: text;
-                       -webkit-text-fill-color: transparent;
+            <h1 style='color: #FFFFFF; font-size: 3rem; font-weight: 700; 
                        margin-bottom: 0.5rem;'>
                 ⚡ NeuraChain AI
             </h1>
-            <p style='color: #666; font-size: 1.3rem; font-weight: 300;'>
+            <p style='color: #B0B0B0; font-size: 1.2rem; font-weight: 400;'>
                 Intelligent Supply Chain Analytics Platform
             </p>
         </div>
@@ -130,50 +166,200 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Custom CSS
+# FORCE STREAMLIT TO USE DARK THEME
+st.markdown("""
+    <script>
+        var elements = window.parent.document.querySelectorAll('.stApp');
+        elements[0].style.backgroundColor = '#0E1117';
+    </script>
+""", unsafe_allow_html=True)
+
+# FORCE DARK THEME - Aggressive CSS Override
 st.markdown("""
 <style>
+    /* FORCE DARK BACKGROUND EVERYWHERE */
+    .stApp {
+        background-color: #0E1117 !important;
+    }
+    
+    .main {
+        background-color: #0E1117 !important;
+    }
+    
+    [data-testid="stAppViewContainer"] {
+        background-color: #0E1117 !important;
+    }
+    
+    [data-testid="stHeader"] {
+        background-color: #0E1117 !important;
+    }
+    
+    [data-testid="stSidebar"] {
+        background-color: #1E1E1E !important;
+    }
+    
+    /* FORCE ALL TEXT TO BE WHITE/LIGHT */
+    body, p, span, div, label, li, td, th, a {
+        color: #FAFAFA !important;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        color: #FFFFFF !important;
+    }
+    
+    /* Main header styling */
     .main-header {
         font-size: 2.5rem;
-        font-weight: bold;
-        color: #1f77b4;
+        font-weight: 700;
+        color: #FFFFFF !important;
         text-align: center;
         padding: 1rem 0;
+        margin-bottom: 1rem;
     }
+    
+    /* Store selector styling */
     .store-selector {
-        background: linear-gradient(135deg, #0066FF 0%, #00E5FF 100%);
+        background: #1E1E1E !important;
         padding: 1.5rem;
-        border-radius: 10px;
-        color: white;
+        border-radius: 8px;
+        border: 1px solid #404040;
+        color: #FFFFFF !important;
         margin-bottom: 2rem;
     }
+    
+    /* Metric card styling */
     .metric-card {
-        background: linear-gradient(135deg, #0066FF 0%, #00E5FF 100%);
-        padding: 1rem;
-        border-radius: 10px;
-        color: white;
+        background: #1E1E1E !important;
+        padding: 1.2rem;
+        border-radius: 8px;
+        border: 1px solid #404040;
+        color: #FFFFFF !important;
         text-align: center;
     }
+    
+    /* Status colors */
     .status-green {
-        color: #28a745;
-        font-weight: bold;
+        color: #4CAF50 !important;
+        font-weight: 600;
         font-size: 1.1em;
     }
+    
     .status-amber {
-        color: #ffc107;
-        font-weight: bold;
+        color: #FFA726 !important;
+        font-weight: 600;
         font-size: 1.1em;
     }
+    
     .status-red {
-        color: #dc3545;
-        font-weight: bold;
+        color: #EF5350 !important;
+        font-weight: 600;
         font-size: 1.1em;
     }
+    
+    /* Alert box styling */
     .logistics-alert {
-        background-color: #fff3cd;
-        border-left: 4px solid #ffc107;
-        padding: 10px;
+        background-color: #2C2C2C !important;
+        border-left: 4px solid #FFA726;
+        padding: 12px;
         margin: 10px 0;
+        color: #FFFFFF !important;
+        border-radius: 4px;
+    }
+    
+    /* FORCE METRIC COLORS */
+    [data-testid="stMetricValue"] {
+        color: #FFFFFF !important;
+        font-size: 1.8rem !important;
+        font-weight: 600 !important;
+    }
+    
+    [data-testid="stMetricLabel"] {
+        color: #B0B0B0 !important;
+        font-size: 0.95rem !important;
+    }
+    
+    [data-testid="stMetricDelta"] {
+        font-size: 0.9rem !important;
+    }
+    
+    /* FORCE INPUT FIELDS DARK */
+    input, textarea, select {
+        background-color: #1E1E1E !important;
+        color: #FFFFFF !important;
+        border: 1px solid #404040 !important;
+    }
+    
+    /* FORCE BUTTONS READABLE */
+    .stButton > button {
+        background-color: #4CAF50 !important;
+        color: #FFFFFF !important;
+        border: none !important;
+    }
+    
+    .stButton > button:hover {
+        background-color: #45a049 !important;
+    }
+    
+    /* FORCE DATAFRAME DARK */
+    .dataframe, table {
+        background-color: #1E1E1E !important;
+        color: #FFFFFF !important;
+    }
+    
+    .dataframe th {
+        background-color: #2C2C2C !important;
+        color: #FFFFFF !important;
+    }
+    
+    .dataframe td {
+        background-color: #1E1E1E !important;
+        color: #FFFFFF !important;
+    }
+    
+    /* FORCE EXPANDER DARK */
+    [data-testid="stExpander"] {
+        background-color: #1E1E1E !important;
+        border: 1px solid #404040 !important;
+    }
+    
+    /* FORCE TABS DARK */
+    [data-testid="stTabs"] {
+        background-color: #0E1117 !important;
+    }
+    
+    button[data-baseweb="tab"] {
+        color: #B0B0B0 !important;
+    }
+    
+    button[data-baseweb="tab"][aria-selected="true"] {
+        color: #FFFFFF !important;
+        border-bottom-color: #4CAF50 !important;
+    }
+    
+    /* FORCE SELECT BOX DARK */
+    [data-baseweb="select"] {
+        background-color: #1E1E1E !important;
+    }
+    
+    [data-baseweb="select"] > div {
+        background-color: #1E1E1E !important;
+        color: #FFFFFF !important;
+    }
+    
+    /* FORCE INFO/WARNING/ERROR BOXES DARK */
+    .stAlert {
+        background-color: #1E1E1E !important;
+        color: #FFFFFF !important;
+    }
+    
+    /* FORCE SIDEBAR ELEMENTS */
+    [data-testid="stSidebar"] * {
+        color: #FAFAFA !important;
+    }
+    
+    /* FORCE CHECKBOX/RADIO LABELS */
+    .stCheckbox label, .stRadio label {
+        color: #FAFAFA !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -1406,7 +1592,7 @@ elif page == "📈 AI Supply & Demand Analysis":
 # Footer
 st.sidebar.markdown("---")
 st.sidebar.markdown("""
-<div style='text-align: center; color: rgba(255,255,255,0.7); font-size: 0.8rem;'>
+<div style='text-align: center; color: #B0B0B0; font-size: 0.8rem;'>
     <p><strong>⚡ NeuraChain AI</strong></p>
     <p>Powered by Advanced ML</p>
     <p>© 2025 All Rights Reserved</p>
